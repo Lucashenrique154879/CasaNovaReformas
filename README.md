@@ -25,9 +25,9 @@ Este é um site estático; não precisa instalar dependências nem executar um b
    vercel --prod
    ```
 
-2. Na configuração do projeto, selecione **Other** como framework. Se o repositório também contiver outras pastas, defina `casa-nova-reformas` como **Root Directory**.
-3. Deixe **Build Command** e **Install Command** vazios. Publique a pasta como está; o `index.html` fica na raiz do projeto.
-4. A configuração [vercel.json](./vercel.json) aplica cabeçalhos básicos de segurança. Não configure um rewrite de SPA: as seções do site usam âncoras e os arquivos estáticos precisam continuar retornando 404 quando ausentes.
+2. Se o repositório também contiver outras pastas, defina `casa-nova-reformas` como **Root Directory**. A configuração [vercel.json](./vercel.json) força framework **Other**, sem build ou instalação, e publica a raiz (`.`).
+3. Envie a pasta inteira: `index.html`, `script.js`, `vercel.json` e a pasta `assets` devem estar juntos na raiz publicada. Não escolha `public`, `dist` ou outra pasta como **Output Directory**.
+4. Não configure um rewrite de SPA: as seções usam âncoras e os arquivos estáticos devem continuar retornando 404 quando ausentes. O `vercel.json` também aplica cabeçalhos básicos de segurança.
 
 ## Vídeo
 
