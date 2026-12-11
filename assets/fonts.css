@@ -1,0 +1,31 @@
+@font-face {
+  font-family: Jost;
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url("./Jost-latin.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: Jost;
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("./Jost-italic-latin.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Playfair Display";
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url("./PlayfairDisplay-italic-latin.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("./JetBrainsMono-latin.woff2") format("woff2");
+}
